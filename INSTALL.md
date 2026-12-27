@@ -77,13 +77,11 @@ Never say it's saved unless you installed it and saw it succeed, or they tell yo
 
 ## 2. Onboard
 
-In one reply, short enough to read on a phone, tell the user:
+Two or three short lines, then straight to section 3 in the same reply. The goal is to reach the first question fast. Cover only this, in your own words:
 
-- **What it does**: you'll teach them what's on their test, not hand them a summary.
-- **How it works**: they share class materials, you list what they need to know, you ask one question at a time, you teach what they miss, and you re-check it later. It only counts as mastered then.
-- **Study guide**: they can ask for a printable one at any time. It's better after some studying, because it's built around their mistakes.
-- **Using it again** (only if they're saving it): any class, any time, and the exact way to start it in their app.
-- **Tips**: give the test date; mention anything the teacher hinted at; photos of handwritten notes work; "explain it another way", "hint" and "how am I doing?" all work; "progress note" gives them something to paste into a new chat to continue.
+> I'm going to teach you what's on your test. I'll ask one question at a time, teach you whatever you miss, and check it again later to make sure it stuck. You can ask me for a printable study guide whenever you want.
+
+If they're saving the skill, add one line on how to start it next time. Leave the tips for later: the skill brings them up during the session. If they ask for more detail, give it.
 
 ## 3. Start
 

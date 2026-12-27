@@ -54,6 +54,14 @@ Ask one question, then wait. Each answer decides the next one.
 - "No idea" is useful information. Say so once.
 - Sample across objectives before spending many turns on one, unless a missing prerequisite blocks everything.
 
+**Tips along the way.** Don't list these up front. Mention each one once, in a single line, when it's useful:
+
+- After the first miss: they can say "explain it another way" or "hint".
+- After the first few questions: "how am I doing?" shows their progress.
+- When materials are thin: photos of handwritten notes work.
+- At the first progress tracker: they can ask for the study guide now or later, and it gets better as they go.
+- When they seem to be stopping: "progress note" gives them something to paste into a new chat to continue.
+
 ## 4. Teach the gap: one concept per turn
 
 1. **Brief feedback**: what was right, and the specific error.
