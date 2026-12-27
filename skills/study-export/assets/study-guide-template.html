@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{TITLE}}</title>
+<!--
+  Study guide template. Fill every {{PLACEHOLDER}}, copy each REPEAT block as
+  needed, and delete blocks you don't use. Keep the CSS as it is.
+  No external scripts, fonts or images: the PDF renderer may be offline.
+-->
+<style>
+  @page { size: Letter; margin: 0.7in 0.75in; }
+  :root { --ink:#1a1a1a; --muted:#5f6368; --rule:#d0d3d6; --soft:#f3f4f6; --accent:#2f5d8a; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif; font-size: 11.5pt; line-height: 1.45; color: var(--ink); margin: 0; }
+  h1 { font-size: 20pt; margin: 0 0 2pt; }
+  h2 { font-size: 14pt; margin: 18pt 0 6pt; padding-bottom: 3pt; border-bottom: 1.5pt solid var(--accent); color: var(--accent); break-after: avoid; }
+  h3 { font-size: 12pt; margin: 0 0 4pt; break-after: avoid; }
+  p { margin: 0 0 5pt; }
+  .meta { color: var(--muted); font-size: 10pt; }
+  .status-line { background: var(--soft); border-left: 3pt solid var(--accent); padding: 6pt 9pt; margin: 8pt 0 4pt; }
+  .night-before { margin: 0; padding-left: 16pt; }
+  .night-before li, .todo li { margin-bottom: 4pt; }
+  .objective { border: 1pt solid var(--rule); border-radius: 4pt; padding: 9pt 11pt; margin: 0 0 9pt; break-inside: avoid; }
+  .mark { float: right; font-size: 10pt; font-weight: 700; color: var(--muted); }
+  .label { font-weight: 700; font-size: 9.5pt; color: var(--muted); }
+  .watch { background: #fff6e5; border-left: 3pt solid #d08a00; padding: 4pt 8pt; margin: 6pt 0 0; }
+  .source { font-size: 9.5pt; color: var(--muted); margin-top: 5pt; }
+  .visual { margin: 7pt 0 2pt; text-align: center; break-inside: avoid; }
+  .visual svg { max-width: 100%; height: auto; }
+  pre.diagram { text-align: left; display: inline-block; font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace; font-size: 9.5pt; line-height: 1.3; background: var(--soft); padding: 6pt 9pt; margin: 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 10.5pt; margin: 4pt 0; }
+  th, td { border: 1pt solid var(--rule); padding: 3pt 6pt; text-align: left; vertical-align: top; }
+  th { background: var(--soft); }
+  .selftest li, .answers li { margin-bottom: 7pt; break-inside: avoid; }
+  .answer-key { break-before: page; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>{{TITLE}}</h1>
+  <div class="meta">{{COURSE}} &middot; {{TEST_NAME_AND_DATE}} &middot; Made {{GUIDE_DATE}}</div>
+  <div class="status-line">{{STATUS_LINE}}</div>
+</header>
+
+<h2>The night before</h2>
+<ol class="night-before">
+  <!-- REPEAT: one per hardest objective (3 to 5) -->
+  <li><strong>{{OBJECTIVE}}</strong>: {{WHAT_TO_REMEMBER}}</li>
+  <!-- /REPEAT -->
+</ol>
+
+<!-- REPEAT: one heading plus its cards per unit -->
+<h2>{{UNIT_NAME}}</h2>
+
+<!-- REPEAT: one card per objective -->
+<section class="objective">
+  <span class="mark">{{STATUS}}</span>
+  <h3>{{OBJECTIVE_TITLE}}</h3>
+  <p>{{KEY_IDEA}}</p>
+  <!-- Optional visual: keep ONE form, or delete the whole div. -->
+  <div class="visual">
+    <!-- (a) Inline SVG -->
+    <svg viewBox="0 0 520 90" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="13">
+      <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker></defs>
+      <rect x="10" y="25" width="140" height="40" rx="5" fill="#f3f4f6" stroke="#1a1a1a"/><text x="80" y="50" text-anchor="middle">{{STEP_1}}</text>
+      <rect x="190" y="25" width="140" height="40" rx="5" fill="#e3ecf5" stroke="#2f5d8a" stroke-width="2"/><text x="260" y="50" text-anchor="middle">{{STEP_2}}</text>
+      <rect x="370" y="25" width="140" height="40" rx="5" fill="#f3f4f6" stroke="#1a1a1a"/><text x="440" y="50" text-anchor="middle">{{STEP_3}}</text>
+      <line x1="150" y1="45" x2="188" y2="45" stroke="#1a1a1a" stroke-width="1.5" marker-end="url(#arr)"/>
+      <line x1="330" y1="45" x2="368" y2="45" stroke="#1a1a1a" stroke-width="1.5" marker-end="url(#arr)"/>
+    </svg>
+    <!-- (b) Comparison table
+    <table><tr><th></th><th>{{A}}</th><th>{{B}}</th></tr><tr><th>{{FEATURE}}</th><td>{{A_VALUE}}</td><td>{{B_VALUE}}</td></tr></table>
+    -->
+    <!-- (c) ASCII diagram
+    <pre class="diagram">{{ASCII_DIAGRAM}}</pre>
+    -->
+  </div>
+  <!-- Only if the learner made this mistake: -->
+  <div class="watch"><span class="label">Watch out:</span> {{LEARNER_MISTAKE}}</div>
+  <div class="source">Source: {{SOURCE}}</div>
+</section>
+<!-- /REPEAT -->
+<!-- /REPEAT -->
+
+<!-- Delete this section if every objective is mastered. -->
+<h2>Still to check</h2>
+<ul class="todo">
+  <!-- REPEAT -->
+  <li><strong>{{OBJECTIVE}}</strong> ({{STATUS}}): {{EVIDENCE_STILL_NEEDED}}</li>
+  <!-- /REPEAT -->
+</ul>
+
+<h2>Self-test</h2>
+<ol class="selftest">
+  <!-- REPEAT: new questions, not ones from the session -->
+  <li>{{QUESTION}}</li>
+  <!-- /REPEAT -->
+</ol>
+
+<section class="answer-key">
+  <h2>Answer key</h2>
+  <ol class="answers">
+    <!-- REPEAT: same order as the self-test -->
+    <li>{{ANSWER}}</li>
+    <!-- /REPEAT -->
+  </ol>
+</section>
+
+</body>
+</html>

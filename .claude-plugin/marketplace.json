@@ -1,0 +1,16 @@
+{
+  "name": "study-export",
+  "owner": {
+    "name": "w-uziel"
+  },
+  "metadata": {
+    "description": "A one-on-one tutor for your next test. Finds what you don't know, teaches it, and makes a printable study guide."
+  },
+  "plugins": [
+    {
+      "name": "study-export",
+      "source": "./",
+      "description": "A one-on-one tutor for your next test. Finds what you don't know, teaches it, and makes a printable study guide."
+    }
+  ]
+}
